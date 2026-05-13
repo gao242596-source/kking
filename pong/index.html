@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🏓 PONG GAME 🏓</h1>
+
+        <div class="scoreboard">
+            <div class="score-item">
+                <div class="score-label">Player</div>
+                <div class="score-value" id="playerScore">0</div>
+            </div>
+            <div class="divider"></div>
+            <div class="score-item">
+                <div class="score-label">Computer</div>
+                <div class="score-value" id="computerScore">0</div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+        <div class="instructions">
+            <h3>📋 How to Play:</h3>
+            <ul>
+                <li><strong>Mouse:</strong> Move your cursor up/down to control left paddle</li>
+                <li><strong>Arrow Keys:</strong> Press ↑↓ to move paddle</li>
+                <li><strong>Objective:</strong> Be the first to reach 10 points</li>
+                <li><strong>Tip:</strong> The ball gains spin based on where it hits your paddle</li>
+            </ul>
+        </div>
+
+        <div id="gameStatus"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
